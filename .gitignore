@@ -1,0 +1,45 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training outputs and generated artifacts
+logs*/
+models*/
+runs/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+events.out.tfevents.*
+
+# Prediction/export outputs
+prediction_results*/
+outputs/
+results/
+
+# Local/private data files
+material_region*/
+*.xlsx
+*.xls
+*.csv
+*.npz
+*.npy
+*.png
+*.jpg
+*.jpeg
+
+# Temporary files
+*.tmp
+*.bak
+*.log
